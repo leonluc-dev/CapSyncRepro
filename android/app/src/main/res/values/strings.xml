@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">reproapp</string>
+    <string name="title_activity_main">reproapp</string>
+    <string name="package_name">com.example.reproapp</string>
+    <string name="custom_url_scheme">com.example.reproapp</string>
+</resources>
